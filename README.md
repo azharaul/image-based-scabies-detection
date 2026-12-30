@@ -114,7 +114,12 @@ documented in [containers/README.md](containers/README.md).
 
 ## Hardware
 
-- **Demo mode (`pixi run reproduce`, CPU):** *Measured values will be updated after local benchmark.*
+- **Demo mode (`pixi run reproduce`, CPU):** Any modern laptop (Linux `linux-64`
+  or macOS `osx-arm64`). Measured on 2026-12-30 (Linux x86_64 / WSL2, 2 cores,
+  CPU-only): 4.5 GB disk for the locked Pixi environment (`.pixi/envs/default`),
+  4.7 MB for synthetic demo data (`data/raw/demo/`), ~85 MB for `results/demo/`
+  (mostly `best_model.keras`); the Snakemake workflow finishes in **1 min 27 s**
+  (~2 min total including Quarto HTML rendering).
 - **Full mode (`pixi run -e gpu reproduce-full`, GPU):** Trained on Google Colab
   **NVIDIA L4 (24 GB VRAM)**; requires ~1.6 GB for downloaded Mendeley archives,
   ~400 MB for selectively extracted images, ~83 MB for `best_model.keras`, and
