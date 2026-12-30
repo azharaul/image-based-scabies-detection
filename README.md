@@ -171,5 +171,5 @@ cite Esteva et al. (2017) as well as both public dataset DOIs listed above.
 
 ## Contact
 
-- **Authors:** Azhar Aulia Priatna (`azhar.aulia@students.yarsi.ac.id`), Aidan Pitra Habibie, and Muhammad Daffa Indra Pradana
+- **Authors:** Azhar Aulia Priatna (`azhar.aulia@students.yarsi.ac.id`)
 - **Issues & reproducibility reports:** <https://github.com/azharaul/image-based-scabies-detection/issues>
